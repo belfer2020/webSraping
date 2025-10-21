@@ -1,0 +1,20 @@
+[
+  {
+    "lekcja": "1 (8:00 - 8:45)",
+    "nauczyciel": "Kowalski",
+    "oddzia\u0142": "2I",
+    "przedmiot": "Matematyka",
+    "sala": "203",
+    "zast\u0119pca": "Nowak",
+    "uwagi": ""
+  },
+  {
+    "lekcja": "2 (8:50 - 9:35)",
+    "nauczyciel": "Nowak",
+    "oddzia\u0142": "1I",
+    "przedmiot": "Fizyka",
+    "sala": "101",
+    "zast\u0119pca": "Wi\u015bniewski",
+    "uwagi": "Uczniowie zwolnieni do domu"
+  }
+]
